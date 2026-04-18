@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>PassCivic</title>
+    <script>
+      const redirectPath = window.location.pathname + window.location.search + window.location.hash
+      sessionStorage.setItem('passcivic_redirect', redirectPath)
+      window.location.replace('/PassCivic/')
+    </script>
+  </head>
+  <body></body>
+</html>
