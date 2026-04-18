@@ -5,9 +5,11 @@ import { europeQuestions } from './questions.europe'
 import { geographieQuestions } from './questions.geographie'
 import { histoireQuestions } from './questions.histoire'
 import { institutionsQuestions } from './questions.institutions'
+import { officialQuizQuestions } from './questions.official'
 import { valeursQuestions } from './questions.valeurs'
 
 export const questionBank: Question[] = [
+  ...officialQuizQuestions,
   ...valeursQuestions,
   ...institutionsQuestions,
   ...droitsQuestions,
@@ -26,6 +28,7 @@ const categories: QuestionCategory[] = [
   'histoire',
   'geographie',
   'culture',
+  'societe',
   'europe'
 ]
 

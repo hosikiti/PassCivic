@@ -1,3 +1,4 @@
+import { formatCategoryLabel } from '../data/categoryLabels'
 import type { OptionIndex, Question } from '../types'
 
 const letters = ['A', 'B', 'C', 'D']
@@ -12,7 +13,7 @@ export function QuestionCard({ question, selectedAnswer, onSelect }: QuestionCar
   return (
     <article className="card question-card">
       <div className="question-meta">
-        <span className={`badge badge-${question.category}`}>{question.category}</span>
+        <span className={`badge badge-${question.category}`}>{formatCategoryLabel(question.category)}</span>
         <span className="kind-pill">
           {question.kind === 'situational' ? 'Mise en situation' : 'Connaissances'}
         </span>

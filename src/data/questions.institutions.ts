@@ -65,13 +65,13 @@ export const institutionsQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Combien y a-t-il de deputes a l Assemblee nationale ?',
-        'Le nombre de sieges a l Assemblee nationale est de :',
-        'L Assemblee nationale compte :'
+        'Quel est le role principal de l Assemblee nationale ?',
+        'L Assemblee nationale participe notamment a :',
+        'Les deputes ont pour mission principale de :'
       ],
-      options: ['577 deputes', '348 deputes', '925 deputes', '101 deputes'],
+      options: ['Voter la loi et controler le gouvernement', 'Nommer les prefets', 'Rendre la justice en dernier ressort', 'Diriger les communes'],
       correctAnswer: 0,
-      explanation: 'L Assemblee nationale compte 577 deputes.'
+      explanation: 'L Assemblee nationale vote la loi et controle l action du gouvernement.'
     },
     {
       prompts: [
@@ -85,13 +85,13 @@ export const institutionsQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Combien de senateurs compte le Senat francais ?',
-        'Le Senat est compose de :',
-        'Le nombre actuel de senateurs est de :'
+        'Quel est le role principal du Senat ?',
+        'Le Senat represente notamment :',
+        'Les senateurs participent a la loi et representent surtout :'
       ],
-      options: ['348 senateurs', '577 senateurs', '200 senateurs', '100 senateurs'],
+      options: ['Les collectivites territoriales de la Republique', 'Les tribunaux europeens', 'Les entreprises privees', 'Les ambassades de France'],
       correctAnswer: 0,
-      explanation: 'Le Senat compte 348 senateurs.'
+      explanation: 'Le Senat participe au vote de la loi et represente les collectivites territoriales.'
     },
     {
       prompts: [
@@ -174,7 +174,7 @@ export const institutionsQuestions = buildCategoryQuestions(
       explanation: 'Le President de la Republique dispose du pouvoir de dissolution de l Assemblee nationale.'
     },
     {
-      question: 'Une famille entend parler de collectivit s territoriales. Parmi ces institutions, laquelle en est une ?',
+      question: 'Une famille entend parler de collectivites territoriales. Parmi ces institutions, laquelle en est une ?',
       options: ['La commune', 'Le Conseil constitutionnel', 'La Cour de cassation', 'Le Conseil des ministres'],
       correctAnswer: 0,
       explanation: 'La commune est une collectivite territoriale, comme le departement ou la region.'

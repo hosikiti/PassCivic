@@ -35,13 +35,13 @@ export const droitsQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'En quelle annee la Securite sociale a-t-elle ete creee ?',
-        'La Securite sociale date de :',
-        'Quel repere chronologique correspond a la creation de la Securite sociale ?'
+        'Payer l impot en France est :',
+        'Quelle affirmation est correcte au sujet de l impot ?',
+        'En France, l impot sert notamment a :'
       ],
-      options: ['1945', '1918', '1958', '2002'],
+      options: ['Une obligation qui finance notamment les services publics', 'Un versement facultatif reserve aux proprietaires', 'Une contribution utilisee seulement pendant les elections', 'Un paiement prive fixe par chaque entreprise'],
       correctAnswer: 0,
-      explanation: 'La Securite sociale a ete creee en 1945.'
+      explanation: 'L impot est une contribution prevue par la loi qui finance notamment les services publics.'
     },
     {
       prompts: [
@@ -85,13 +85,13 @@ export const droitsQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Quel organisme verse notamment les allocations familiales ?',
-        'La CAF est surtout connue pour :',
-        'Que signifie l acronyme CAF ?'
+        'Qu appelle-t-on une discrimination ?',
+        'En France, une discrimination consiste notamment a :',
+        'Quelle situation peut caracteriser une discrimination interdite par la loi ?'
       ],
-      options: ['Caisse d allocations familiales', 'Cour administrative francaise', 'Commission d aide fiscale', 'Caisse d assurance ferroviaire'],
+      options: ['Traiter moins favorablement une personne en raison d un critere interdit par la loi', 'Demander une piece d identite pour une demarche', 'Respecter le reglement interieur d une ecole', 'Organiser une election municipale'],
       correctAnswer: 0,
-      explanation: 'La CAF signifie Caisse d allocations familiales.'
+      explanation: 'Une discrimination consiste a traiter une personne moins favorablement en raison d un critere interdit par la loi.'
     },
     {
       prompts: [
@@ -115,18 +115,18 @@ export const droitsQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Le PACS est :',
-        'Que designe le sigle PACS ?',
-        'En droit francais, le PACS correspond a :'
+        'En France, le mariage civil peut etre conclu :',
+        'Quelle affirmation est correcte sur le mariage civil ?',
+        'Le mariage civil en France est :'
       ],
-      options: ['Un pacte civil de solidarite', 'Un permis d acces au code social', 'Une caisse de retraite privee', 'Un statut reserve aux etudiants'],
+      options: ['Entre deux personnes majeures selon la loi', 'Reserve aux couples ayant des enfants', 'Subordonne a une ceremonie religieuse', 'Interdit aux personnes de nationalite etrangere'],
       correctAnswer: 0,
-      explanation: 'Le PACS est un pacte civil de solidarite.'
+      explanation: 'Le mariage civil est celebre en mairie entre deux personnes qui remplissent les conditions prevues par la loi.'
     }
   ],
   [
     {
-      question: 'Une salari ee constate qu elle est moins payee qu un collegue pour le meme travail a qualification egale. Quel principe peut-elle invoquer ?',
+      question: 'Une salariee constate qu elle est moins payee qu un collegue pour le meme travail a qualification egale. Quel principe peut-elle invoquer ?',
       options: ['L egalite de remuneration', 'La dissolution de l Assemblee', 'Le droit de veto du maire', 'La souverainete monetaire'],
       correctAnswer: 0,
       explanation: 'Le droit protege l egalite de remuneration pour un travail de valeur egale.'
@@ -156,7 +156,7 @@ export const droitsQuestions = buildCategoryQuestions(
       explanation: 'La liberte syndicale est protegee.'
     },
     {
-      question: 'Une personne majeur e veut signer seule un contrat. A partir de quel age est-ce possible en principe ?',
+      question: 'Une personne majeure veut signer seule un contrat. A partir de quel age est-ce possible en principe ?',
       options: ['18 ans', '15 ans', '16 ans', '17 ans'],
       correctAnswer: 0,
       explanation: 'La majorite legale est fixee a 18 ans.'
@@ -168,10 +168,10 @@ export const droitsQuestions = buildCategoryQuestions(
       explanation: 'Les propos haineux ou diffamatoires peuvent etre sanctionnes.'
     },
     {
-      question: 'Une famille cherche un organisme pour les aides familiales. Quel sigle faut-il connaitre ?',
-      options: ['CAF', 'CNRS', 'INSEE', 'CESE'],
+      question: 'Un habitant demande pourquoi il doit payer des impots. Quelle reponse est correcte ?',
+      options: ['Les impots financent notamment les services publics', 'Les impots sont facultatifs', 'Les impots servent seulement aux campagnes electorales', 'Les impots remplacent toutes les lois'],
       correctAnswer: 0,
-      explanation: 'La CAF verse notamment des aides et allocations familiales.'
+      explanation: 'L impot est une contribution prevue par la loi qui finance notamment les services publics.'
     },
     {
       question: 'Des salaries envisagent une greve pour defendre leurs conditions de travail. Quelle affirmation est correcte ?',
@@ -180,10 +180,10 @@ export const droitsQuestions = buildCategoryQuestions(
       explanation: 'Le droit de greve est reconnu par la loi.'
     },
     {
-      question: 'Un couple ne souhaite pas se marier mais veut un statut juridique commun. Une possibilite est :',
-      options: ['Le PACS', 'Le quorum', 'Le referendum local obligatoire', 'Le livret de famille provisoire'],
+      question: 'Deux personnes majeures veulent se marier civilement en France. Quelle affirmation est correcte ?',
+      options: ['Le mariage civil est ouvert a deux personnes majeures selon la loi', 'Le mariage civil est reserve aux hommes', 'Il depend d une autorisation religieuse', 'Il supprime l egalite entre epoux'],
       correctAnswer: 0,
-      explanation: 'Le PACS est une forme d union civile.'
+      explanation: 'Le mariage civil est celebre en mairie selon les regles prevues par la loi.'
     }
   ]
 )

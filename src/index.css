@@ -114,6 +114,7 @@ h2 {
 
 .hero-copy,
 .empty-state,
+.official-note,
 .review-explanation,
 .resume-copy,
 .score-copy,
@@ -199,10 +200,26 @@ h2 {
 
 .legend-grid,
 .history-list,
+.official-list,
 .review-list,
 .options-grid {
   display: grid;
   gap: 12px;
+}
+
+.official-list {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+.official-list li {
+  color: var(--ink);
+  line-height: 1.45;
+}
+
+.official-note a {
+  color: var(--blue);
+  font-weight: 600;
 }
 
 .legend-item,
@@ -241,6 +258,7 @@ h2 {
 .badge-histoire,
 .badge-geographie,
 .badge-culture,
+.badge-societe,
 .badge-europe {
   color: var(--white);
 }
@@ -267,6 +285,10 @@ h2 {
 
 .badge-culture {
   background: #8a4fff;
+}
+
+.badge-societe {
+  background: #9b3d48;
 }
 
 .badge-europe {

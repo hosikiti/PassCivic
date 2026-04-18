@@ -1,5 +1,7 @@
 import { useMemo } from 'react'
 import { useNavigate } from 'react-router-dom'
+import { categoryLabels } from '../data/categoryLabels'
+import { officialQuestionCount } from '../data/officialQuestions'
 import { buildSessionQuestions, questionBank } from '../data/questions'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import type { QuizHistoryEntry, QuizSessionState } from '../types'
@@ -8,16 +10,6 @@ const SESSION_KEY = 'passcivic_session'
 const HISTORY_KEY = 'passcivic_history'
 
 const sessionLengths = [5, 10, 20, 40]
-
-const categoryLabels = {
-  valeurs: 'Valeurs republicaines',
-  institutions: 'Institutions',
-  droits: 'Droits et devoirs',
-  histoire: 'Histoire',
-  geographie: 'Geographie',
-  culture: 'Culture',
-  europe: 'Europe'
-}
 
 interface HomePageProps {
   offlineReady: boolean
@@ -36,6 +28,7 @@ export function HomePage({ offlineReady }: HomePageProps) {
   const { value: savedSession } = useLocalStorage<QuizSessionState | null>(SESSION_KEY, null)
 
   const recentHistory = useMemo(() => history.slice(0, 3), [history])
+  const totalPreparationQuestions = questionBank.length
 
   const startQuiz = (count: number) => {
     const questions = buildSessionQuestions(count)
@@ -59,6 +52,8 @@ export function HomePage({ offlineReady }: HomePageProps) {
           conditions reelles, meme hors ligne apres un premier chargement.
         </p>
         <div className="hero-stats">
+          <span>{totalPreparationQuestions} questions au total</span>
+          <span>{officialQuestionCount} questions officielles integrees au quiz</span>
           <span>40 questions</span>
           <span>45 minutes</span>
           <span>32 bonnes reponses pour reussir</span>
@@ -80,6 +75,21 @@ export function HomePage({ offlineReady }: HomePageProps) {
             Une session de {savedSession.questions?.length ?? savedSession.questionIds.length} questions est en attente. Ouvrez le quiz pour la reprendre.
           </p>
         ) : null}
+      </section>
+
+      <section className="card">
+        <div className="section-heading">
+          <h2>Questions officielles</h2>
+          <span>{officialQuestionCount} questions</span>
+        </div>
+        <p className="official-note">
+          Les formulations officielles du ministere sont maintenant utilisees
+          dans le quiz avec des choix de reponse recherches et rediges selon nos
+          criteres de naturalisation.
+        </p>
+        <button type="button" className="secondary-button" onClick={() => navigate('/official')}>
+          Voir la liste officielle
+        </button>
       </section>
 
       <section className="card">

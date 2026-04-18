@@ -115,13 +115,13 @@ export const valeursQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Quel texte fondamental ouvre le bloc de constitutionnalite en matiere de droits ?',
+        'Quel texte de 1789 affirme les droits et libertes fondamentaux ?',
         'La Republique se refere notamment a quel texte de 1789 pour les droits fondamentaux ?',
-        'Parmi ces textes, lequel fonde une partie des principes republicains ?'
+        'Parmi ces textes, lequel est un grand repere des droits fondamentaux ?'
       ],
       options: ['La Declaration des droits de l homme et du citoyen', 'Le Code civil uniquement', 'Le Code du commerce', 'Le traite de Versailles'],
       correctAnswer: 0,
-      explanation: 'La DDHC de 1789 fait partie des textes de reference pour les droits fondamentaux.'
+      explanation: 'La Declaration des droits de l homme et du citoyen de 1789 est un texte fondamental pour les droits et libertes.'
     }
   ],
   [

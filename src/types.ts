@@ -5,6 +5,7 @@ export type QuestionCategory =
   | 'histoire'
   | 'geographie'
   | 'culture'
+  | 'societe'
   | 'europe'
 
 export type QuestionKind = 'knowledge' | 'situational'

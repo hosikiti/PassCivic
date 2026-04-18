@@ -19,7 +19,7 @@ export const histoireQuestions = buildCategoryQuestions(
         'La DDHC est un texte majeur de :',
         'A quel grand moment de l histoire francaise rattache-t-on la DDHC ?'
       ],
-      options: ['La Revolution francaise', 'Le Second Empire', 'La Lib eration', 'La guerre d Algerie'],
+      options: ['La Revolution francaise', 'Le Second Empire', 'La Liberation', 'La guerre d Algerie'],
       correctAnswer: 0,
       explanation: 'La DDHC est un texte phare de la Revolution francaise.'
     },
@@ -51,7 +51,7 @@ export const histoireQuestions = buildCategoryQuestions(
       ],
       options: ['Ve Republique', 'IIIe Republique', 'IVe Republique', 'Ire Republique'],
       correctAnswer: 0,
-      explanation: 'La France est aujourd hui sous la Ve Republique.'
+      explanation: 'La France est sous la Ve Republique.'
     },
     {
       prompts: [
@@ -69,7 +69,7 @@ export const histoireQuestions = buildCategoryQuestions(
         'La date du 11 novembre 1918 correspond a :',
         'Que commemore-t-on le 11 novembre en France ?'
       ],
-      options: ['L armistice de 1918', 'La Lib eration de Paris', 'La fin de la guerre d Algerie', 'La declaration Schuman'],
+      options: ['L armistice de 1918', 'La Liberation de Paris', 'La fin de la guerre d Algerie', 'La declaration Schuman'],
       correctAnswer: 0,
       explanation: 'Le 11 novembre 1918 marque l armistice mettant fin aux combats de la Premiere Guerre mondiale.'
     },
@@ -177,7 +177,7 @@ export const histoireQuestions = buildCategoryQuestions(
       question: 'Quel regime politique actuel un guide peut-il citer en parlant de la France contemporaine ?',
       options: ['La Ve Republique', 'La monarchie absolue', 'Le Premier Empire', 'La IIIe Republique'],
       correctAnswer: 0,
-      explanation: 'La France est aujourd hui sous la Ve Republique.'
+      explanation: 'La France est sous la Ve Republique.'
     },
     {
       question: 'Un visiteur entend parler de Mai 68. De quoi s agit-il principalement ?',

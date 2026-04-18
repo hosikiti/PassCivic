@@ -5,185 +5,185 @@ export const cultureQuestions = buildCategoryQuestions(
   [
     {
       prompts: [
-        'Quel ecrivain est l auteur de "Les Miserables" ?',
-        'Qui a ecrit "Les Miserables" ?',
-        'Parmi ces auteurs, lequel est associe a "Les Miserables" ?'
+        'En France, a qui appartient la souverainete nationale ?',
+        'Qui detient la souverainete nationale dans la Republique francaise ?',
+        'La souverainete nationale appartient :'
       ],
-      options: ['Victor Hugo', 'Moliere', 'Marcel Proust', 'Albert Camus'],
+      options: ['Au peuple', 'Au gouvernement seul', 'Aux juges', 'Aux prefets'],
       correctAnswer: 0,
-      explanation: 'Victor Hugo est l auteur de "Les Miserables".'
+      explanation: 'Dans la Republique francaise, la souverainete nationale appartient au peuple.'
     },
     {
       prompts: [
-        'Quel dramaturge francais est l auteur du "Malade imaginaire" ?',
-        'Qui a ecrit "Le Malade imaginaire" ?',
-        'Quel grand auteur de theatre faut-il associer au "Malade imaginaire" ?'
+        'Qu est-ce que le suffrage universel direct ?',
+        'En France, le suffrage universel direct signifie que :',
+        'Quelle definition correspond au suffrage universel direct ?'
       ],
-      options: ['Moliere', 'Voltaire', 'Racine', 'Balzac'],
+      options: ['Les citoyens votent directement pour choisir leurs representants ou le President selon l election', 'Les elus choisissent toujours a la place des citoyens', 'Seuls les maires peuvent voter', 'Le vote est reserve aux administrations'],
       correctAnswer: 0,
-      explanation: 'Moliere est l auteur du "Malade imaginaire".'
+      explanation: 'Le suffrage universel direct signifie que les citoyens votent directement pour des elections comme la presidentielle ou les legislatives.'
     },
     {
       prompts: [
-        'Quel philosophe francais est celebre pour la formule "Je pense, donc je suis" ?',
-        'A qui associe-t-on la formule "Je pense, donc je suis" ?',
-        'Quel philosophe francais faut-il retenir pour "Cogito ergo sum" ?'
+        'Pour voter a une election politique en France, il faut en principe :',
+        'Quelle condition generale permet de voter en France ?',
+        'Pour participer au vote, un citoyen doit notamment :'
       ],
-      options: ['Rene Descartes', 'Jean-Jacques Rousseau', 'Voltaire', 'Simone de Beauvoir'],
+      options: ['Etre majeur, de nationalite francaise et inscrit sur les listes electorales', 'Avoir un emploi stable', 'Payer plus d impots que les autres', 'Etre proprietaire de son logement'],
       correctAnswer: 0,
-      explanation: 'Rene Descartes est celebre pour la formule "Je pense, donc je suis".'
+      explanation: 'Pour voter en France, il faut en principe etre majeur, de nationalite francaise et inscrit sur les listes electorales.'
     },
     {
       prompts: [
-        'Quelle scientifique francaise a recu deux prix Nobel ?',
-        'Qui est la celebre scientifique associee a la radioactivite et a deux prix Nobel ?',
-        'Parmi ces personnalites, laquelle a obtenu deux prix Nobel ?'
+        'Qu est-ce qu un referendum ?',
+        'En France, un referendum est :',
+        'Quelle definition correspond au referendum ?'
       ],
-      options: ['Marie Curie', 'Sophie Germain', 'George Sand', 'Louise Michel'],
+      options: ['Un vote direct des citoyens sur une question ou un texte', 'Une reunion de ministres', 'Un jugement rendu par un tribunal', 'Une election reservee aux maires'],
       correctAnswer: 0,
-      explanation: 'Marie Curie a recu deux prix Nobel.'
+      explanation: 'Un referendum permet aux citoyens de se prononcer directement sur une question ou un texte.'
     },
     {
       prompts: [
-        'Quel savant francais est associe au vaccin contre la rage et a la pasteurisation ?',
-        'Qui faut-il citer pour la pasteurisation ?',
-        'Quel scientifique francais a marque l histoire de la microbiologie ?'
+        'Pour pouvoir voter, il faut etre inscrit sur :',
+        'En France, l inscription electorale se fait sur :',
+        'Quel support administratif conditionne le droit de vote ?'
       ],
-      options: ['Louis Pasteur', 'Auguste Lumiere', 'Gustave Eiffel', 'Claude Monet'],
+      options: ['Les listes electorales', 'Le livret de famille', 'Le cadastre', 'Le registre des entreprises'],
       correctAnswer: 0,
-      explanation: 'Louis Pasteur est un scientifique majeur de la microbiologie.'
+      explanation: 'L inscription sur les listes electorales est necessaire pour voter.'
     },
     {
       prompts: [
-        'Quel peintre est associe au mouvement impressionniste et aux "Nympheas" ?',
-        'Qui a peint les "Nympheas" ?',
-        'Quel artiste faut-il relier a l impressionnisme et aux jardins de Giverny ?'
+        'Le vote secret signifie que :',
+        'Dans l isoloir, le secret du vote garantit que :',
+        'Quelle affirmation correspond au vote secret ?'
       ],
-      options: ['Claude Monet', 'Paul Cezanne', 'Auguste Renoir', 'Edgar Degas'],
+      options: ['Personne ne doit connaitre votre choix de vote', 'Le maire choisit pour les habitants', 'Le vote doit etre annonce publiquement', 'Le bulletin est signe par l electeur'],
       correctAnswer: 0,
-      explanation: 'Claude Monet est une figure centrale de l impressionnisme.'
+      explanation: 'Le vote secret protege la liberte de choix de chaque electeur.'
     },
     {
       prompts: [
-        'Quel monument parisien a ete construit pour l Exposition universelle de 1889 ?',
-        'Quel symbole de Paris date de l Exposition universelle de 1889 ?',
-        'Parmi ces monuments, lequel a ete concu par Gustave Eiffel ?'
+        'Dans une democratie, voter permet notamment de :',
+        'Une election sert principalement a :',
+        'Le vote permet aux citoyens de :'
       ],
-      options: ['La tour Eiffel', 'Notre-Dame de Paris', 'Le Louvre', 'Le Pantheon'],
+      options: ['Choisir des representants ou se prononcer sur une question', 'Remplacer les tribunaux', 'Eviter de respecter la loi', 'Nommer directement tous les fonctionnaires'],
       correctAnswer: 0,
-      explanation: 'La tour Eiffel a ete construite pour l Exposition universelle de 1889.'
+      explanation: 'Le vote permet aux citoyens de participer a la vie democratique.'
     },
     {
       prompts: [
-        'Quel palais est un grand musee national parisien ?',
-        'Le Louvre est :',
-        'Quel lieu parisien est a la fois un ancien palais et un musee majeur ?'
+        'La citoyennete francaise implique a la fois :',
+        'Etre citoyen francais donne notamment :',
+        'Quelle affirmation decrit le mieux la citoyennete francaise ?'
       ],
-      options: ['Le Louvre', 'Le palais Bourbon', 'Matignon', 'Le palais du Luxembourg'],
+      options: ['Des droits politiques et des devoirs envers la Republique', 'Des avantages sans aucune obligation', 'Le droit de refuser toutes les lois', 'Un role reserve aux fonctionnaires'],
       correctAnswer: 0,
-      explanation: 'Le Louvre est l un des plus grands musees du monde.'
+      explanation: 'La citoyennete francaise donne des droits politiques et implique aussi des devoirs.'
     },
     {
       prompts: [
-        'Quel site royal est situe pres de Paris et illustre la monarchie francaise ?',
-        'Le chateau de Versailles est surtout connu comme :',
-        'Quel lieu faut-il associer a Louis XIV et a la monarchie francaise ?'
+        'En France, respecter la loi est :',
+        'Quel devoir s impose a tous dans la Republique ?',
+        'Dans une democratie, chacun doit :'
       ],
-      options: ['Versailles', 'Le Centre Pompidou', 'Le Mont-Saint-Michel', 'Le Stade de France'],
+      options: ['Respecter les lois de la Republique', 'Choisir seulement les lois qui lui plaisent', 'Suivre uniquement les regles de sa commune', 'Ignorer les decisions de justice'],
       correctAnswer: 0,
-      explanation: 'Le chateau de Versailles symbolise la monarchie francaise, notamment sous Louis XIV.'
+      explanation: 'Le respect de la loi fait partie de la vie democratique et de l Etat de droit.'
     },
     {
       prompts: [
-        'Quel prix litteraire francais est parmi les plus prestigieux ?',
-        'Le prix Goncourt recompense principalement :',
-        'Quel prix faut-il connaitre dans la vie litteraire francaise ?'
+        'La liberte d association permet notamment de :',
+        'En France, la liberte d association autorise :',
+        'Quel droit est lie a la vie associative ?'
       ],
-      options: ['Le prix Goncourt', 'Le Ballon d or', 'Le Cesar de la meilleure musique', 'Le prix du Senat'],
+      options: ['Creer ou rejoindre une association dans le respect de la loi', 'Interdire toute reunion entre habitants', 'Former une milice privee', 'Remplacer les elections par des clubs prives'],
       correctAnswer: 0,
-      explanation: 'Le prix Goncourt est l un des plus prestigieux prix litteraires francais.'
+      explanation: 'La liberte d association permet de se regrouper autour d un projet commun dans le respect de la loi.'
     },
     {
       prompts: [
-        'Quelle institution veille notamment sur la langue francaise ?',
-        'L Academie francaise est connue pour :',
-        'Quel organisme est traditionnellement associe a la langue francaise ?'
+        'A partir de quel age vote-t-on en principe en France ?',
+        'L age minimal pour voter est en principe :',
+        'En regle generale, on peut voter a partir de :'
       ],
-      options: ['L Academie francaise', 'Le Conseil constitutionnel', 'Le CESE', 'La Banque de France'],
+      options: ['18 ans', '16 ans', '17 ans', '21 ans'],
       correctAnswer: 0,
-      explanation: 'L Academie francaise est une institution historique liee a la langue francaise.'
+      explanation: 'En principe, on peut voter a partir de 18 ans.'
     },
     {
       prompts: [
-        'Qui sont les pionniers du cinema francais et mondial a la fin du XIXe siecle ?',
-        'Les freres Lumiere sont connus pour :',
-        'Parmi ces noms, lesquels sont associes aux debuts du cinema ?'
+        'Qu est-ce qu un service public ?',
+        'En France, un service public est notamment :',
+        'Quelle definition correspond au service public ?'
       ],
-      options: ['Les freres Lumiere', 'Les freres Montgolfier', 'Les freres Pereire', 'Les freres Curie'],
+      options: ['Une activite d interet general assuree ou organisee par une personne publique', 'Une entreprise privee qui choisit librement ses clients', 'Une association reservee a ses seuls membres', 'Un service religieux obligatoire'],
       correctAnswer: 0,
-      explanation: 'Les freres Lumiere sont des pionniers du cinema.'
+      explanation: 'Un service public repond a un besoin d interet general et fonctionne selon des regles communes.'
     }
   ],
   [
     {
-      question: 'Un touriste souhaite voir un monument parisien associe a 1889 et a Gustave Eiffel. Que faut-il lui conseiller ?',
-      options: ['La tour Eiffel', 'Le palais Bourbon', 'Le Sacre-Coeur de Montmartre comme symbole officiel', 'Le Centre Pompidou'],
+      question: 'Lors d un debat, quelqu un affirme que la souverainete appartient seulement au gouvernement. Quelle reponse est correcte ?',
+      options: ['Non, la souverainete nationale appartient au peuple', 'Oui, le gouvernement decide seul', 'Oui, les juges remplacent le peuple', 'Non, elle appartient aux prefets'],
       correctAnswer: 0,
-      explanation: 'La tour Eiffel a ete construite pour l Exposition universelle de 1889.'
+      explanation: 'Dans la Republique francaise, la souverainete nationale appartient au peuple.'
     },
     {
-      question: 'Dans une bibliotheque, quel auteur faut-il chercher pour lire "Les Miserables" ?',
-      options: ['Victor Hugo', 'Moliere', 'Rousseau', 'Marcel Pagnol'],
+      question: 'Une personne veut voter mais n est pas inscrite. Quelle regle generale faut-il rappeler ?',
+      options: ['Il faut etre inscrit sur les listes electorales pour voter', 'Il suffit de presenter une facture', 'Il suffit d etre salarie', 'Le vote ne demande aucune formalite'],
       correctAnswer: 0,
-      explanation: 'Victor Hugo est l auteur des "Miserables".'
+      explanation: 'L inscription sur les listes electorales est necessaire pour voter.'
     },
     {
-      question: 'Un eleve cherche le nom du philosophe du "Je pense, donc je suis". Quelle reponse faut-il donner ?',
-      options: ['Rene Descartes', 'Denis Diderot', 'Emile Zola', 'Jean de La Fontaine'],
+      question: 'Un responsable demande a un salarie quel candidat il a choisi dans l isoloir. Quelle reponse est correcte ?',
+      options: ['Le vote est secret et ce choix n a pas a etre revele', 'Le salarie doit repondre a son employeur', 'Le maire decide qui peut garder le secret', 'Le secret du vote ne vaut que pour les retraites'],
       correctAnswer: 0,
-      explanation: 'La formule est associee a Rene Descartes.'
+      explanation: 'Le secret du vote protege la liberte de chaque electeur.'
     },
     {
-      question: 'Quel grand musee parisien un visiteur peut-il choisir pour voir la Joconde ?',
-      options: ['Le Louvre', 'L Assemblee nationale', 'Le Senat', 'La Sorbonne'],
+      question: 'Les citoyens sont appeles a repondre directement par oui ou non a une question nationale. De quel type de vote s agit-il ?',
+      options: ['D un referendum', 'D une dissolution', 'D une investiture', 'D une nomination'],
       correctAnswer: 0,
-      explanation: 'Le Louvre abrite notamment la Joconde.'
+      explanation: 'Un referendum permet aux citoyens de se prononcer directement sur une question ou un texte.'
     },
     {
-      question: 'Une personne veut visiter un grand symbole de la monarchie francaise. Quel site faut-il citer ?',
-      options: ['Le chateau de Versailles', 'La tour Eiffel', 'Le palais Bourbon', 'Le Stade de France'],
+      question: 'Des habitants veulent creer une association sportive dans leur quartier. Quelle affirmation est correcte ?',
+      options: ['Ils le peuvent dans le respect de la loi', 'Seul le prefet peut creer une association', 'Une association remplace la mairie', 'Une association n est autorisee que pour les partis politiques'],
       correctAnswer: 0,
-      explanation: 'Versailles est fortement associe a la monarchie francaise.'
+      explanation: 'La liberte d association permet de creer une association dans le respect de la loi.'
     },
     {
-      question: 'Quel prix un amateur de litterature francaise doit-il connaitre ?',
-      options: ['Le prix Goncourt', 'Le prix Nobel de physique', 'La Legion d honneur sportive', 'Le prix du Conseil d Etat'],
+      question: 'Une personne nouvellement naturalisee demande ce que signifie etre citoyen francais. Quelle reponse convient ?',
+      options: ['Avoir des droits politiques et des devoirs envers la Republique', 'Pouvoir ignorer toutes les lois', 'Etre dispense de toute contribution commune', 'Ne plus avoir besoin de voter'],
       correctAnswer: 0,
-      explanation: 'Le prix Goncourt est un prix litteraire majeur.'
+      explanation: 'La citoyennete francaise donne des droits et implique aussi des devoirs.'
     },
     {
-      question: 'Un lyceen prepare un expose sur les debuts du cinema. Quels noms peut-il citer ?',
-      options: ['Les freres Lumiere', 'Les freres Jacob', 'Les freres Pereire', 'Les freres Michelin'],
+      question: 'Un jeune de 18 ans demande a quoi sert une election. Quelle reponse est la plus juste ?',
+      options: ['Elle permet de choisir des representants ou de se prononcer sur une question', 'Elle remplace les tribunaux', 'Elle sert a modifier seul la Constitution', 'Elle annule les lois en vigueur'],
       correctAnswer: 0,
-      explanation: 'Les freres Lumiere sont des pionniers du cinema.'
+      explanation: 'Le vote permet aux citoyens de participer a la vie democratique.'
     },
     {
-      question: 'Dans un cours de sciences, quelle figure francaise faut-il citer pour la radioactivite et deux prix Nobel ?',
-      options: ['Marie Curie', 'George Sand', 'Camille Claudel', 'Colette'],
+      question: 'Quelqu un affirme qu il peut ne respecter que les lois qu il approuve. Quelle reponse est correcte ?',
+      options: ['Non, chacun doit respecter les lois de la Republique', 'Oui, chacun choisit ses propres lois', 'Oui, seulement en ligne', 'Non, seules les communes font la loi'],
       correctAnswer: 0,
-      explanation: 'Marie Curie a obtenu deux prix Nobel.'
+      explanation: 'Le respect de la loi fait partie de la vie democratique.'
     },
     {
-      question: 'Une personne veut connaitre l institution symboliquement liee a la langue francaise. Il s agit de :',
-      options: ['L Academie francaise', 'L OTAN', 'L ONU', 'Le Conseil de l Europe'],
+      question: 'Une personne demande pourquoi les listes electorales sont importantes. Quelle reponse faut-il donner ?',
+      options: ['Elles permettent de participer au vote', 'Elles remplacent la carte d identite', 'Elles servent a payer les impots locaux', 'Elles sont reservees aux elus'],
       correctAnswer: 0,
-      explanation: 'L Academie francaise est une institution emblematique de la langue francaise.'
+      explanation: 'Les listes electorales servent a organiser le droit de vote.'
     },
     {
-      question: 'Pour un expose sur l impressionnisme, quel peintre des Nympheas faut-il retenir ?',
-      options: ['Claude Monet', 'Victor Hugo', 'Eugene Delacroix', 'Auguste Rodin'],
+      question: 'Un usager pense qu un service public peut choisir librement les personnes qu il accepte. Quelle affirmation est correcte ?',
+      options: ['Non, un service public repond a l interet general et applique des regles communes', 'Oui, comme une entreprise privee', 'Oui, si le maire est d accord', 'Non, car seuls les tribunaux accueillent du public'],
       correctAnswer: 0,
-      explanation: 'Claude Monet est l auteur des Nympheas.'
+      explanation: 'Un service public fonctionne pour l interet general selon des regles communes.'
     }
   ]
 )

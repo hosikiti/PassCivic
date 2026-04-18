@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
+import { formatCategoryLabel } from '../data/categoryLabels'
 import { useLocalStorage } from '../hooks/useLocalStorage'
 import type { QuizHistoryEntry, QuizSessionState, ResultsRouteState } from '../types'
 
@@ -116,7 +117,7 @@ export function ResultsPage() {
                   </span>
                   <div>
                     <h3>{question.question}</h3>
-                    <p className="review-category">{question.category}</p>
+                    <p className="review-category">{formatCategoryLabel(question.category)}</p>
                   </div>
                 </div>
                 <p>

@@ -6,7 +6,7 @@ export const europeQuestions = buildCategoryQuestions(
     {
       prompts: [
         'Quel traite de 1957 est un texte fondateur de la construction europeenne ?',
-        'Le traite de Rome date de :',
+        'Quel traite faut-il citer parmi les textes fondateurs signes en 1957 ?',
         'Quel texte fondateur de l integration europeenne a ete signe en 1957 ?'
       ],
       options: ['Le traite de Rome', 'Le traite de Lisbonne', 'Le traite de Nice', 'Le traite de Verdun'],
@@ -26,7 +26,7 @@ export const europeQuestions = buildCategoryQuestions(
     {
       prompts: [
         'Quel traite de 1992 cree l Union europeenne ?',
-        'Le traite de Maastricht date de :',
+        'Quel traite faut-il citer pour la creation de l Union europeenne en 1992 ?',
         'Quel traite faut-il retenir pour la naissance de l Union europeenne ?'
       ],
       options: ['Le traite de Maastricht', 'Le traite de Rome', 'Le traite de Versailles', 'Le traite de Schengen'],
@@ -45,9 +45,9 @@ export const europeQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Combien l Union europeenne compte-t-elle de membres aujourd hui ?',
+        'Combien l Union europeenne compte-t-elle d Etats membres ?',
         'Le nombre d Etats membres de l Union europeenne est de :',
-        'L Union europeenne rassemble actuellement :'
+        'L Union europeenne compte :'
       ],
       options: ['27 Etats membres', '12 Etats membres', '31 Etats membres', '18 Etats membres'],
       correctAnswer: 0,
@@ -87,7 +87,7 @@ export const europeQuestions = buildCategoryQuestions(
       prompts: [
         'La devise de l Union europeenne est :',
         'Quelle phrase symbolise l Union europeenne ?',
-        'Quel est le motto de l Union europeenne ?'
+        'Quelle devise correspond a l Union europeenne ?'
       ],
       options: ['Unie dans la diversite', 'Liberte, Egalite, Fraternite', 'Travail, Paix, Securite', 'Paix et ordre'],
       correctAnswer: 0,
@@ -115,13 +115,13 @@ export const europeQuestions = buildCategoryQuestions(
     },
     {
       prompts: [
-        'Quelle juridiction de l Union europeenne interprete le droit de l Union ?',
-        'Quel organe judiciaire europeen veille a l interpretation du droit de l Union ?',
-        'A Luxembourg, quelle cour est chargee du droit de l Union europeenne ?'
+        'Quel drapeau represente l Union europeenne ?',
+        'Le drapeau de l Union europeenne comporte :',
+        'Parmi ces symboles, lequel correspond a l Union europeenne ?'
       ],
-      options: ['La Cour de justice de l Union europeenne', 'La Cour de cassation', 'Le Conseil constitutionnel', 'La CEDH'],
+      options: ['Douze etoiles sur fond bleu', 'Un coq blanc sur fond rouge', 'Trois bandes bleu blanc rouge', 'Une balance doree sur fond vert'],
       correctAnswer: 0,
-      explanation: 'La Cour de justice de l Union europeenne interprete le droit de l Union.'
+      explanation: 'Le drapeau de l Union europeenne montre douze etoiles jaunes sur fond bleu.'
     }
   ],
   [
@@ -156,7 +156,7 @@ export const europeQuestions = buildCategoryQuestions(
       explanation: 'Le traite de Maastricht cree l Union europeenne.'
     },
     {
-      question: 'Une personne pense que l Union europeenne compte 6 membres aujourd hui. Quelle correction faut-il apporter ?',
+      question: 'Une personne pense que l Union europeenne compte 6 membres. Quelle correction faut-il apporter ?',
       options: ['Elle compte 27 Etats membres', 'Elle compte toujours 6 Etats', 'Elle en compte 40', 'Elle en compte 13'],
       correctAnswer: 0,
       explanation: 'L Union europeenne compte 27 Etats membres.'
@@ -168,7 +168,7 @@ export const europeQuestions = buildCategoryQuestions(
       explanation: 'Le traite de Rome de 1957 est un texte fondateur de la construction europeenne.'
     },
     {
-      question: 'Dans un debate, quelqu un cite "Unie dans la diversite". A quoi cette devise correspond-elle ?',
+      question: 'Dans un debat, quelqu un cite "Unie dans la diversite". A quoi cette devise correspond-elle ?',
       options: ['A l Union europeenne', 'A la Republique francaise', 'A l ONU', 'A l OTAN'],
       correctAnswer: 0,
       explanation: 'Il s agit de la devise de l Union europeenne.'
@@ -180,10 +180,10 @@ export const europeQuestions = buildCategoryQuestions(
       explanation: 'La citoyennete europeenne ouvre le droit de voter et d etre candidat a certaines elections dans l Etat de residence.'
     },
     {
-      question: 'Quel organe europeen interprete le droit de l Union et tranche certains litiges a Luxembourg ?',
-      options: ['La Cour de justice de l Union europeenne', 'La Cour de cassation', 'Le Conseil d Etat', 'Le Conseil europeen'],
+      question: 'Un eleve voit un drapeau bleu avec douze etoiles jaunes. Que represente-t-il ?',
+      options: ['L Union europeenne', 'Le Conseil constitutionnel', 'La Republique francaise', 'L ONU'],
       correctAnswer: 0,
-      explanation: 'La CJUE interprete le droit de l Union europeenne.'
+      explanation: 'Le drapeau europeen est bleu avec douze etoiles jaunes.'
     }
   ]
 )
